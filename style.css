@@ -1,0 +1,79 @@
+/* Overall Page Styling */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background-color: #e6f0fa;  /* Light blue background */
+  color: #333;
+}
+
+/* Header Styling */
+header {
+  background-color: #1e3d59;  /* Deep navy blue */
+  color: white;
+  padding: 30px 0;
+  text-align: center;
+}
+
+/* Section Styling */
+section {
+  background-color: #ffffff;  /* White for clean contrast */
+  padding: 30px 25px;
+  margin: 20px auto;
+  border-radius: 12px;
+  max-width: 900px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Section Headings */
+section h2 {
+  color: #1e3d59;
+  border-bottom: 2px solid #1e3d59;
+  padding-bottom: 8px;
+}
+
+/* Image Styling */
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+/* List Styling */
+ul {
+  list-style: square;
+  padding-left: 25px;
+}
+
+/* Project Section Cards */
+.project {
+  margin-top: 20px;
+}
+
+/* Resume Link */
+#resume a {
+  color: #0066cc;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+#resume a:hover {
+  text-decoration: underline;
+}
+
+/* Contact Section */
+#contact p {
+  margin: 8px 0;
+}
+
+/* Footer Styling */
+footer {
+  background-color: #1e3d59;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 14px;
+  margin-top: 30px;
+}
